@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Orders | NeoCart Admin</title>
+
+  <!-- Shared Dashboard CSS -->
+  <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="dashboard-header">
+  <h2>NeoCart – Orders Management 📦</h2>
+
+  <div class="header-actions">
+    <button onclick="toggleTheme()">🌙</button>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="dashboard-nav">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="products.html">Products</a>
+  <a href="orders.html" class="active">Orders</a>
+
+  <!-- Future -->
+  <a href="#" class="disabled">Customers</a>
+  <a href="#" class="disabled">Reports</a>
+</nav>
+
+<hr>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="dashboard-content">
+
+  <!-- ORDERS LIST -->
+  <section class="card" style="grid-column: 1 / -1;">
+    <h3>Customer Orders</h3>
+    <p class="muted">
+      Review, track, and manage all customer orders
+    </p>
+
+    <div id="orderList" class="list-box">
+      <!-- admin.js will load orders here -->
+    </div>
+  </section>
+
+  <!-- ORDER STATS -->
+  <section class="card">
+    <h3>Order Overview</h3>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <h4>Total Orders</h4>
+        <p>--</p>
+      </div>
+
+      <div class="stat-box">
+        <h4>Pending</h4>
+        <p>--</p>
+      </div>
+
+      <div class="stat-box">
+        <h4>Delivered</h4>
+        <p>--</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE FEATURES -->
+  <section class="card future">
+    <h3>Upcoming Order Tools 🚀</h3>
+    <ul>
+      <li>Update order status (Pending / Shipped / Delivered)</li>
+      <li>Search & filter orders</li>
+      <li>Download invoices</li>
+      <li>Customer order history</li>
+      <li>Bulk order actions</li>
+    </ul>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="dashboard-footer">
+  <p>© 2026 NeoCart | Admin Orders</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="../../js/api.js"></script>
+<script src="../../js/admin.js"></script>
+
+</body>
+</html>

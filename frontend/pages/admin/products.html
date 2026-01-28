@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Products | NeoCart Admin</title>
+  <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+
+<header class="dashboard-header">
+  <h2>NeoCart – Product Management 🛍️</h2>
+
+  <div class="header-actions">
+    <button onclick="toggleTheme()">🌙</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<nav class="dashboard-nav">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="products.html" class="active">Products</a>
+  <a href="orders.html">Orders</a>
+
+   <!-- Future -->
+  <a href="#" class="disabled">Customers</a>
+  <a href="#" class="disabled">Reports</a>
+</nav>
+
+<main class="dashboard-content">
+
+  <!-- ADD PRODUCT -->
+  <section class="card" style="grid-column:1/-1">
+    <h3>Add New Product</h3>
+
+    <form id="productForm" class="form-grid" enctype="multipart/form-data">
+      <input type="text" id="name" placeholder="Product Name" required>
+      <input type="number" id="price" placeholder="Price (₹)" required>
+      <input type="number" id="stock" placeholder="Stock Quantity" required>
+      <input type="text" id="description" placeholder="Description" required>
+
+      <input type="file" id="image" accept="image/*" required>
+      <img id="preview" style="max-width:80px; display:none; border-radius:8px">
+
+      <button class="primary-btn">Add Product</button>
+    </form>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="card">
+  <h3>Search Products</h3>
+
+  <div class="form-grid">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search by product name..."
+    >
+
+    <button class="primary-btn" onclick="filterProducts()">
+      Search
+    </button>
+  </div>
+</section>
+
+
+  <!-- PRODUCT LIST -->
+  <section class="card" style="grid-column:1/-1">
+    <h3>Existing Products</h3>
+    <div id="productList" class="list-box"></div>
+  </section>
+
+  <!-- ANALYTICS -->
+  <section class="card">
+    <h3>Product Analytics</h3>
+    <div class="stats-grid">
+      <div class="stat-box">
+        <h4>Total Products</h4>
+        <p id="totalProducts">--</p>
+      </div>
+      <div class="stat-box">
+        <h4>Total Stock</h4>
+        <p id="totalStock">--</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="dashboard-footer">
+  © 2026 NeoCart | Product Management
+</footer>
+
+<script src="../../js/api.js"></script>
+<script src="../../js/admin.js"></script>
+</body>
+</html>

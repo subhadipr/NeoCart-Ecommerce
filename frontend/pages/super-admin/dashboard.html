@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Super Admin Dashboard | NeoCart</title>
+
+  <link rel="stylesheet" href="../../css/dashboard.css">
+ 
+  <!-- Future: chart / icons -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="dashboard-header">
+  <h2>NeoCart – Super Admin Panel 👑</h2>
+
+  <div class="header-actions">
+    <!-- Future feature -->
+    <button onclick="toggleTheme()">🌙</button>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="dashboard-nav">
+  <a href="dashboard.html" class="active">Dashboard</a>
+  <a href="employees.html">Employees</a>
+
+  <!-- Future pages -->
+  <a href="#" class="disabled">Admins</a>
+  <a href="#" class="disabled">System Logs</a>
+  <a href="#" class="disabled">Analytics</a>
+</nav>
+
+<hr>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="dashboard-content">
+
+  <!-- Welcome -->
+  <section class="card">
+    <h3>Welcome, Super Admin 👋</h3>
+    <p>
+      This dashboard gives you full control over the NeoCart system.
+    </p>
+  </section>
+
+  <!-- Analytics Overview -->
+  <section class="card">
+    <h3>System Overview 📊</h3>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <h4>Total Users</h4>
+        <p>--</p>
+      </div>
+
+      <div class="stat-box">
+        <h4>Total Employees</h4>
+        <p>--</p>
+      </div>
+
+      <div class="stat-box">
+        <h4>Total Orders</h4>
+        <p>--</p>
+      </div>
+    </div>
+
+    <!-- Future: Chart -->
+    <!-- <canvas id="orderChart"></canvas> -->
+  </section>
+
+  <!-- Current Features -->
+  <section class="card">
+    <h3>Current Features ✅</h3>
+    <ul>
+      <li>Employee Add / Activate / Deactivate</li>
+      <li>Secure Super Admin Authentication</li>
+      <li>Role-based Access (backend ready)</li>
+    </ul>
+  </section>
+
+  <!-- Future Features -->
+  <section class="card future">
+    <h3>Planned Features 🚀</h3>
+    <ul>
+      <li>Multi-level admin management</li>
+      <li>System activity & audit logs</li>
+      <li>Advanced analytics & reports</li>
+      <li>Force logout & session control</li>
+      <li>Email & notification system</li>
+    </ul>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="dashboard-footer">
+  <p>© 2026 NeoCart | Super Admin System</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="../../js/api.js"></script>
+<script src="../../js/superAdmin.js"></script>
+
+</body>
+</html>

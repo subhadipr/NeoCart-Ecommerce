@@ -1,0 +1,204 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ================= PAGE BACKGROUND ================= */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #2171f1, #ccd4e5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: bgFade 1s ease;
+}
+
+@keyframes bgFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ================= AUTH CARD ================= */
+.auth-box {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 14px;
+  padding: 30px 28px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+  animation: cardPop 0.8s ease;
+}
+
+@keyframes cardPop {
+  0% {
+    transform: translateY(40px) scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* ================= HEADING ================= */
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ================= FORM ================= */
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ================= INPUT ================= */
+.auth-box input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1.8px solid #d1d5db;
+  background: #f9fafb;
+  outline: none;
+  transition: all 0.35s ease;
+}
+
+/* ===== ICON SIZE FIX ===== */
+.input-group .icon {
+  font-size: 25px;   /* আগে 16px ছিল */
+  opacity: 0.8;
+}
+
+
+/* hover */
+.auth-box input:hover {
+  background: #fff;
+}
+
+/* focus animation */
+.auth-box input:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+  transform: translateY(-2px);
+}
+
+/* ================= BUTTON ================= */
+.auth-box button {
+  margin-top: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+/* hover animation */
+.auth-box button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.45);
+}
+
+/* click */
+.auth-box button:active {
+  transform: scale(0.97);
+}
+
+/* ================= LINKS ================= */
+.auth-link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #334155;
+}
+
+.auth-link a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* ================= ERROR SHAKE ================= */
+.input-error {
+  border-color: #dc2626 !important;
+  animation: shake 0.35s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+  75% { transform: translateX(-6px); }
+  100% { transform: translateX(0); }
+}
+
+/* ================= AUTH TOP NAV ================= */
+.auth-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px 24px;
+
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  background: transparent;
+  z-index: 10;
+}
+
+/* Home button */
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+
+  transition: all 0.3s ease;
+}
+
+.home-btn:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-1px);
+}
+
+
+  
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+  .auth-box {
+    width: 92%;
+    padding: 26px 22px;
+  }
+.home-btn {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}

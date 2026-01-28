@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NeoCart | Online Shopping</title>
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <!-- LOGO -->
+  <div class="logo-wrap">
+    <img src="assets/images/neokart.png"  class="logo-img">
+    <span class="logo-text">NeoCart</span>
+  </div>
+
+  <div class="search-box">
+    <input
+      type="text"
+      class="search"
+      placeholder="Search for products..."
+    >
+    <button class="search-btn">Search</button>
+  </div>
+
+  <div class="header-links">
+    <a href="pages/auth/login.html">Login</a>
+    <a href="pages/user/cart.html">Cart</a>
+  </div>
+</header>
+
+<!-- ================= CATEGORY BAR ================= -->
+<nav class="category-bar">
+  <a href="#">Mobiles</a>
+  <a href="#">Electronics</a>
+  <a href="#">Fashion</a>
+  <a href="#">Home</a>
+  <a href="#">Books</a>
+
+  <!-- Future -->
+  <a href="#" class="disabled">Offers</a>
+</nav>
+
+<!-- ================= HERO / BANNER ================= -->
+<section class="banner">
+  <div class="banner-inner">
+
+    <div class="banner-content">
+      <h1>Welcome to NeoCart</h1>
+      <p>Shop smart. Shop fast. Shop NeoCart.</p>
+      <a href="#products" class="cta-btn">Start Shopping</a>
+    </div>
+
+    <div class="banner-image">
+      <img
+        src="assets/images/Online-Shopping-Flat-Design-Illustration-Graphics-3807225-1.jpg"
+        alt="Online Shopping">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products" id="products">
+  <h2>Featured Products</h2>
+  <p class="muted">Top picks hand-selected for you</p>
+
+  <!-- JS injects product cards -->
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="features">
+  <div class="feature-card">
+    <h3>🚚 Fast Delivery</h3>
+    <p>Quick & reliable shipping nationwide</p>
+  </div>
+
+  <div class="feature-card">
+    <h3>🔒 Secure Payments</h3>
+    <p>100% secure checkout experience</p>
+  </div>
+
+  <div class="feature-card">
+    <h3>💬 Support</h3>
+    <p>24/7 customer support ready to help</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>© 2026 NeoCart. All rights reserved.</p>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

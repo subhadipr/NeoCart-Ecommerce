@@ -1,0 +1,18 @@
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .search-box input {
+    width: 180px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+

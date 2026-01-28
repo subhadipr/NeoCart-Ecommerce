@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | NeoCart</title>
+  <link rel="stylesheet" href="../../css/auth.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="auth-nav">
+  <a href="../../index.html" class="home-btn">🏠 Home</a>
+</nav>
+
+<!-- ================= REGISTER BOX ================= -->
+<div class="auth-box">
+  <h2>Create Account</h2>
+
+  <form id="registerForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <!-- Admin employee only -->
+    <input type="text" id="employeeId" placeholder="Employee ID (admin only)">
+
+    <button type="submit">Register</button>
+  </form>
+
+  <p class="auth-link">
+    Already have an account? <a href="login.html">Login</a>
+  </p>
+</div>
+
+<script src="../../js/api.js"></script>
+<script src="../../js/auth.js"></script>
+</body>
+</html>

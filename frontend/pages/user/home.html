@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard | NeoCart</title>
+
+  <!-- Shared Dashboard CSS -->
+  <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="dashboard-header">
+  <h2>NeoCart – User Dashboard 🛒</h2>
+
+  <div class="header-actions">
+    <button onclick="toggleTheme()">🌙</button>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="dashboard-nav">
+  <a href="home.html" class="active">Home</a>
+  <a href="cart.html">Cart</a>
+  <a href="orders.html">Orders</a>
+  <a href="profile.html">Profile</a>
+
+  <!-- Future -->
+  <a href="#" class="disabled">Wishlist</a>
+  <a href="#" class="disabled">Notifications</a>
+</nav>
+
+<hr>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="dashboard-content">
+
+  <!-- WELCOME CARD -->
+  <section class="card">
+    <h3>Welcome back 👋</h3>
+    <p class="muted">
+      Browse products, manage your cart, and track your orders easily.
+    </p>
+  </section>
+
+  <!-- USER OVERVIEW -->
+  <section class="card">
+    <h3>Your Activity 📊</h3>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <h4>Cart Items</h4>
+        <p>--</p>
+      </div>
+
+      <div class="stat-box">
+        <h4>Total Orders</h4>
+        <p>--</p>
+      </div>
+
+      <div class="stat-box">
+        <h4>Delivered</h4>
+        <p>--</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="card" style="grid-column: 1 / -1;">
+    <h3>Available Products</h3>
+    <p class="muted">
+      Discover products and add them to your cart
+    </p>
+
+    <div id="productGrid" class="list-box"></div>
+  </section>
+
+  <!-- FUTURE FEATURES -->
+  <section class="card future">
+    <h3>Upcoming Features 🚀</h3>
+    <ul>
+      <li>Wishlist & saved items</li>
+      <li>Order tracking timeline</li>
+      <li>Product reviews & ratings</li>
+      <li>Personalized recommendations</li>
+      <li>Offers & notifications</li>
+    </ul>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="dashboard-footer">
+  <p>© 2026 NeoCart | User Panel</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="../../js/api.js"></script>
+<script src="../../js/user.js"></script>
+
+</body>
+</html>
